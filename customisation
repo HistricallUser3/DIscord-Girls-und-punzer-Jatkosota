@@ -73,3 +73,16 @@
 [class*="panelSubtext"] {
     color: var(--sidebar-text-color) !important;
 }
+
+#app-mount .title_c38106::before {
+        content: "❤️Girls Und Punzer❤️";
+        color: rgb(255,255,255,0.5);
+        font-weight: 500;
+
+        position: left;
+        margin-right: 10px;
+    }
+    #app-mount .title_c38106 {
+        background-color: var(--secondary3-colour);
+        border-bottom: 3px solid var(--primary3-colour)
+    }
